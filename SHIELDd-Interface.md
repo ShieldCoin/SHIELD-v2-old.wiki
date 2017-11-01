@@ -5,7 +5,7 @@ In windows, you need to run the program in two windows, one for the SHIELD proce
 
 Keep in mind that the windows version is slightly slower than the Linux version
 
-So to run your SHIELDd.exe and open a new command prompt (WIN+R, "cmd", ENTER)
+S run your SHIELDd.exe and open a new command prompt (WIN+R, "cmd", ENTER)
 
 then drag SHIELDd.exe into the command prompt and after that, you can type in your command.
 
