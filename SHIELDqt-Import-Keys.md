@@ -11,7 +11,7 @@ Run the Program
 
 Then `WIN+R, "cmd", ENTER`, drag the command line program into the new window
 
-Then type ` importprivkey <key`
+Then type ` importprivkey <key>`
 
 Your command line will look something `C:\User\Null\SHIELDd.exe importprivkey ab219ce819fdab219ce819fdab219ce819fd`
 
