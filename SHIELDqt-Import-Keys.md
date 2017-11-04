@@ -15,3 +15,5 @@ Now you have imported your keys
 
 
 If you are having trouble with locked wallets goto: https://bitcointalk.org/index.php?topic=2234453.msg24004974#msg24004974
+
+If you are getting code -4 see: https://bitcointalk.org/index.php?topic=2234453.msg24005161#msg24005161
