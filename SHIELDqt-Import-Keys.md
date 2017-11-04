@@ -12,3 +12,6 @@ Your command will look something `importprivkey ab219ce819fdab219ce819fdab219ce8
 
 Then hit enter and you have to wait for ~2min after it's done it will make a new line without command.
 Now you have imported your keys
+
+
+If you are having trouble with locked wallets goto: https://bitcointalk.org/index.php?topic=2234453.msg24004974#msg24004974
