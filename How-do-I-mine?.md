@@ -33,7 +33,7 @@ A lot of the info required to run the software are already available, so all you
 Here are some instructions on getting that info.
 
 ### Algo
-The algorithm you take a choice(although cpu only has one with the current software), with our coin you can choose from: `Scrypt, x17, groestl, blake2s, lyra2v2`
+The algorithm you take, is just a choice(although cpu only has one with the current software). With our coin you can choose from the algorithm: `Scrypt, x17, groestl, blake2s, lyra2v2`
 
 ### Pool Address
 For the pool_address you can look it up at one of our pools:
@@ -51,7 +51,7 @@ It's almost always located on the main page, where the give an example miner con
 
 ### Algo Port
 The Algo port is also located on the pool's site:
-It uses a diffrent port per algo, the port is usually situated next to the Algo name in the table of Algo's, Coins and miners.
+It takes a different port per algo per site, the port is usually situated next to the Algo name in the table of Algo's, Coins and miners.
 
 Example:
 bilbotel.fr has x17 on the table on the left which has port 3573
