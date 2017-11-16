@@ -21,7 +21,7 @@ Now you can edit it to tweak or make your mining configuration.
 
 these bat files usually look something like this:
 
-`<MiningSoftware> -a <Algo> -o stratum+tcp://<pool_address>:<Algo_Port> -u XSHWALLETADDRESS -p c=XSH`
+`<MiningSoftware> -[a|k] <Algo> -o stratum+tcp://<pool_address>:<Algo_Port> -u XSHWALLETADDRESS -p c=XSH`
 
 for example:
 
