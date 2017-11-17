@@ -13,9 +13,9 @@
 ## Rare bounties
 | Type of Bounties| Description                            | Bounty        |
 |  -------------  | :------------------------------------: | -------------:|
-| Comming soon    | Example                                | 1500 XSH      |
+| Coming soon    | Example                                | 1500 XSH      |
 
 ## Legendary bounties
 | Type of Bounties| Description                            | Bounty        |
 |  -------------  | :------------------------------------: | -------------:|
-| Comming soon    | Example                                | 1500 XSH      |
+| Coming soon    | Example                                | 1500 XSH      |
