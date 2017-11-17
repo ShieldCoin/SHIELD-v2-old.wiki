@@ -20,7 +20,7 @@
 ## Rare bounties
 | Type of Bounties| Description                            | Bounty        |
 |  -------------  | :------------------------------------: | -------------:|
-| Coming soon     | Example                                | 1500 XSH      |
+| Upgrade Electrum| Electrum 2.4.2 -> >2.9.2               | 5000 XSH      |
 
 ## Legendary bounties
 | Type of Bounties| Description                            | Bounty        |
