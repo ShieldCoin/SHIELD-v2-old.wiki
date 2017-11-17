@@ -10,12 +10,19 @@
 | New Feature     | Add a new feature that is useful       | 1000 XSH      |
 | Listed bounty   | Bounties that are listed below         | Depends       |
 
+\* Requested beforehand
+
+**We can deny you a bounty/pull-request if we think your work doesn't satisfy a bounty**
+
+**Bounty prices can change from time to time because of inflation/deflation**
+
+
 ## Rare bounties
 | Type of Bounties| Description                            | Bounty        |
 |  -------------  | :------------------------------------: | -------------:|
-| Coming soon    | Example                                | 1500 XSH      |
+| Coming soon     | Example                                | 1500 XSH      |
 
 ## Legendary bounties
 | Type of Bounties| Description                            | Bounty        |
 |  -------------  | :------------------------------------: | -------------:|
-| Coming soon    | Example                                | 1500 XSH      |
+| Coming soon     | Example                                | 1500 XSH      |
