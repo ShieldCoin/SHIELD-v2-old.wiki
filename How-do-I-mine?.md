@@ -38,7 +38,7 @@ The algorithm you take, is just a choice(although cpu only has one with the curr
 ### Pool Address
 For the pool_address you can look it up at one of our pools:
 
-`xsh.umine.org
+`xsh.uMine.org
 Beardedpool.fr(on hold)
 uMine.org
 Bigmine.org
