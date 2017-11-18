@@ -38,7 +38,8 @@ The algorithm you take, is just a choice(although cpu only has one with the curr
 ### Pool Address
 For the pool_address you can look it up at one of our pools:
 
-`Beardedpool.fr(on hold)
+`xsh.umine.org
+Beardedpool.fr(on hold)
 uMine.org
 Bigmine.org
 Bilbotel.fr
