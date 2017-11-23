@@ -7,4 +7,6 @@ Start tor
 
 Then open the electrum wallet go to network > proxy and set it to SOCKS5, make sure the now enabled area's contain localhost and 9050
 
-That's it
+Now change the server to <onionadress>
+
+And that's it
