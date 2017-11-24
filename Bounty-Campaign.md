@@ -21,6 +21,7 @@
 | Type of Bounties| Description                            | Bounty        |
 |  -------------  | :------------------------------------: | -------------:|
 | Upgrade Electrum| Electrum 2.4.2 -> >2.9.2               | 5000 XSH      |
+| Fix QT Style Icons | Some qt icons don't show            | 5000 XSH      |
 
 ## Legendary bounties
 | Type of Bounties| Description                            | Bounty        |
