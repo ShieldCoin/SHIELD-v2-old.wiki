@@ -6,7 +6,7 @@ In the electrum wallet do Wallet -> Private Keys -> Export where you can get you
 We recommend only importing keys with balance as importing keys can take a long time.
 
 
-In your top-bar menu select Help > DebugWindow
+In your top-bar menu select Help > DebugWindow<br>
 IF you have 'encrypted' your wallet you will first need to unlock it with `walletpassphrase <password> 100000`
 And then type ` importprivkey <key>`
 
