@@ -7,9 +7,7 @@ We recommend only importing keys with balance as importing keys can take a long 
 
 
 In your top-bar menu select Help > DebugWindow
-
 IF you have 'encrypted' your wallet you will first need to unlock it with `walletpassphrase <password> 100000`
-
 And then type ` importprivkey <key>`
 
 Your command will look something `importprivkey ab219ce819fdab219ce819fdab219ce819fd`
