@@ -6,7 +6,7 @@ Assuming you want to make a paper wallet, send all your coins to one of your add
 
 Go to `help(toolbar) > debug console(tab in the new window)`
 
-Use the following format of commands:
+Use the following format of commands(you only need to do it if you have `encrypted` your wallet):
 
 `walletpassphrase <password> 10000000` e.g. `walletpassphrase "don't use this password" 100000000`
 
