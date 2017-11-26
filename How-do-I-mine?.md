@@ -48,7 +48,7 @@ AntMinepool
 Pool.n-engine
 TheBSODPool`
 
-It's almost always located on the main page, where the give an example miner configuration.
+It's almost always located on the main page, where they give an example miner configuration.
 
 ### Algo Port
 The Algo port is also located on the pool's site:
