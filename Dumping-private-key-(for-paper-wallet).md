@@ -10,7 +10,7 @@ Use the following format of commands(you only need to do it if you have `encrypt
 
 `walletpassphrase <password> 10000000` e.g. `walletpassphrase "don't use this password" 100000000`
 
-If you got a error about staking try restarting the wallet.<br>
+If you got a error about staking/mining/minting try restarting the wallet.<br>
 Make sure to use the address you send all your coins to for the next step.<br>
 Then use this format of commands:
 
