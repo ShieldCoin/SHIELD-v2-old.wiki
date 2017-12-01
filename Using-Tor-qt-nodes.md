@@ -14,6 +14,6 @@ Run a tor client, Tor browser of daemon is fine.
 
 Make a shortcut to your SHIELD-qt.exe
 
-Go to properties > Target and add `"-tor=127.0.0.1:9150"` (tor can also use 9050, you can check in torrc, the launcher or Tor browser(at the proxy settings)
+Right click the newly created shortcut, go to properties > Target and add `"-tor=127.0.0.1:9150"` (tor can also use 9050, you can check in torrc, the launcher or Tor browser(at the proxy settings)
 
 Now your IP will be hidden at all times using the tor network
