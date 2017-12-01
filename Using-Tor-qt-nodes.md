@@ -8,7 +8,7 @@ connect=egwk5cpy557dphqm.onion
 connect=catogooot5rsf3li.onion
 ```
 
-Remove any addnodes to non tor addresses
+Remove any addnode to non tor addresses
 
 Run a tor client, Tor browser of daemon is fine.
 
