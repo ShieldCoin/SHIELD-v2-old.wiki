@@ -21,11 +21,15 @@ Now you can edit it to tweak or make your mining configuration.
 
 these bat files usually look something like this:
 
-`<MiningSoftware> -<a|k> <Algo> -o stratum+tcp://<pool_address>:<Algo_Port> -u XSHWALLETADDRESS -p c=XSH`
+```
+<MiningSoftware> -<a|k> <Algo> -o stratum+tcp://<pool_address>:<Algo_Port> -u XSHWALLETADDRESS -p c=XSH
+```
 
 for example:
 
-`ccminer -a lyra2v2 -o stratum+tcp://pool.bilbotel.fr:5766 -u STKcaQS8MVBs1C457k89pCvverLvH58a1w -p c=XSH`
+```
+ccminer -a lyra2v2 -o stratum+tcp://pool.bilbotel.fr:5766 -u STKcaQS8MVBs1C457k89pCvverLvH58a1w -p c=XSH
+```
 
 ## Getting the configuration right
 Sometimes it's hard to get the configuration of your mining correct.
@@ -38,7 +42,8 @@ The algorithm you take, is just a choice(although cpu only has one with the curr
 ### Pool Address
 For the pool_address you can look it up at one of our pools:
 
-`xsh.uMine.org
+```
+xsh.uMine.org
 Beardedpool.fr(on hold)
 uMine.org
 Bigmine.org
@@ -46,7 +51,8 @@ Bilbotel.fr
 Mining-Dutch
 AntMinepool
 Pool.n-engine
-TheBSODPool`
+TheBSODPool
+```
 
 It's almost always located on the main page, where they give an example miner configuration.
 
