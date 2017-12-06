@@ -56,3 +56,14 @@ It takes a different port per algo per site, the port is usually situated next t
 
 Example:
 bilbotel.fr has x17 on the table on the left which has port 3573
+
+# Full examples
+
+## AMD
+
+Download and extract the windows version of: https://github.com/nicehash/sgminer/releases
+
+First make a .bat file in the same directory as the .exe file from your selected mining software. Now you can edit it to tweak or make your mining configuration.
+
+put in it something like:
+sgminer -k lyra2v2 -o stratum+tcp://xsh.umine:4533 -u STKcaQS8MVBs1C457k89pCvverLvH58a1w -p c=XSH
