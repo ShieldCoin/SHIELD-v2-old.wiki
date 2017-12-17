@@ -1,19 +1,22 @@
-# QT Tor
-Add this to your SHIELD.conf in %appdata%/SHIELD/ or ~/.SHIELD/
+# Using Tor nodes with the QT wallet
+1. Add the following to your `SHIELD.conf` in `%appdata%/SHIELD/` (Windows) or `~/.SHIELD/` (Linux):
 
-```
-onlynet=tor
-connect=2bbcmwbxoicst2h2.onion
-connect=egwk5cpy557dphqm.onion
-connect=catogooot5rsf3li.onion
-```
+   ```
+   onlynet=tor
+   connect=2bbcmwbxoicst2h2.onion
+   connect=egwk5cpy557dphqm.onion
+   connect=catogooot5rsf3li.onion
+   ```
+2. Remove any `addnode=` lines to non-Tor (non-"onion") addresses.
 
-Remove any addnode to non tor addresses
+3. Run a Tor client such as the Tor daemon (e.g. `tor.exe` from the "expert bundle" at https://www.torproject.org/download/download).
 
-Run a tor client, Tor browser of daemon is fine.
+4. Right-click and `Copy` your `SHIELD-qt.exe`, then `Paste Shortcut` to create a shortcut.
 
-Make a shortcut to your SHIELD-qt.exe
+5. Right-click the newly-created shortcut, go to `Properties`, then add `"-tor=127.0.0.1:9050"` at the end of the `Target` field.
 
-Right click the newly created shortcut, go to properties > Target and add `"-tor=127.0.0.1:9150"` (tor can also use 9050, you can check in torrc, the launcher or Tor browser at the proxy settings)
+   e.g. `D:\SHIELD-qt.exe -tor=127.0.0.1:9050`
 
-Now your IP will be hidden at all times using the tor network
+   _**Note:** Tor may use port 9150 instead (e.g. for the browser bundle). If the above doesn't work, change the port to 9150 and try again._
+
+Now your wallet's node IP will be hidden at all times through the Tor network.
