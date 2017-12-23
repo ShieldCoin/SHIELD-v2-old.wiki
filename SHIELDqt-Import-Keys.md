@@ -4,7 +4,7 @@
 
    _**Note:** We only recommend importing keys with a non-zero balance, as importing keys can take a long time._
 
-2. Select `Help > Debug window`, then click on the `Console` tab.
+2. In the QT wallet, select `Help > Debug window`, then click on the `Console` tab.
 
    If you have 'encrypted' your wallet, you will first need to unlock it with:
 
