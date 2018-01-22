@@ -1,5 +1,5 @@
 # Using Tor nodes with the QT wallet
-1. Add the following to your `SHIELD.conf` in `%appdata%/SHIELD/` (Windows) or `~/.SHIELD/` (Linux):
+1. Add the following to your `SHIELD.conf` in `%appdata%/SHIELD/` (Windows)l, `~/.SHIELD/` (Linux) or `~/Library/Application Support/SHIELD` for mac:
 
    ```
    onlynet=tor
