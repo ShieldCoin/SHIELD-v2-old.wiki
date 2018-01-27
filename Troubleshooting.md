@@ -23,6 +23,14 @@ Bootstrapping is a way to load the majority of blockchain without having to sync
 You can get bootstraps from https://github.com/ShieldCoin/SHIELD/releases/tag/blockchain
 You install them by extracting them to your **_Data-folder_** (having a clean datadir might help)
 
+### Stopped syncing
+There is a small possibility that your wallet/node stops syncing at some point, this can be either because of the version of your wallet or that you are on the wrong chain
+
+To resolve this: 
+* Update to the latest wallet
+* Delete everything in _**Config-file**_ except wallet.dat and SHIELD.conf
+* Restart the new wallet
+
 ## Importing keys
 
 ### Balance not showing up
