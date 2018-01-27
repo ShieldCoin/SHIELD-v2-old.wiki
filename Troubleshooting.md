@@ -1,0 +1,31 @@
+# QT
+
+## Definitions
+Definitions will be marked with **Bold** and _Italic_ for the result of **_Example_**
+
+### Data-folder: 
+Your data folder depends on your platform and/or settings
+Defaults are:
+* Windows: %appdata%/SHIELD
+* Mac: ~/Library/Application Support/SHIELD
+* Linux: ~/.SHIELD
+
+### Config-file
+This is always SHIELD.conf in your _**Data-folder**_ if it doesn't exist you are free to make one
+(just make sure it's not SHIELD.conf.txt)
+
+## Syncing
+
+### Getting nodes
+Add the contents of https://blockstats.pw/shield/addnode/ to _**Config-file**_ in your **_Data-folder_** and restart the wallet
+
+### Bootstrapping
+Bootstrapping is a way to load the majority of blockchain without having to sync via nodes,<br>
+You can get bootstraps from https://github.com/ShieldCoin/SHIELD/releases/tag/blockchain
+You install them by extracting them to your **_Data-folder_** (having a clean datadir might help)
+
+## Importing keys
+
+### Balance not showing up
+Add `rescan=1` to your _**Config-file**_ in **_Data-folder_**, then restart the wallet it might take longer to load
+Now you should see the wallet balance correctly (You can remove `rescan=1` from _**Config-file**_ if wanted)
