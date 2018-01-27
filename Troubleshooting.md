@@ -28,3 +28,7 @@ You install them by extracting them to your **_Data-folder_** (having a clean da
 ### Balance not showing up
 Add `rescan=1` to your _**Config-file**_ in **_Data-folder_**, then restart the wallet it might take longer to load
 Now you should see the wallet balance correctly (You can remove `rescan=1` from _**Config-file**_ if wanted)
+
+## The 'Self-efficacy' way
+If you want to find something out by yourself your best bet is checking the **_Data-folder_** for debug.log
+and seeing what the most recent events were, if you have worked with other coins before this might resolve the situation faster
