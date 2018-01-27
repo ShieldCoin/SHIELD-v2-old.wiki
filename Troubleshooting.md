@@ -4,15 +4,14 @@
 Definitions will be marked with **Bold** and _Italic_ for the result of **_Example_**
 
 ### Data-folder: 
-Your data folder depends on your platform and/or settings
-Defaults are:
-* Windows: %appdata%/SHIELD
-* Mac: ~/Library/Application Support/SHIELD
-* Linux: ~/.SHIELD
+Your data folder depends on your platform and/or settings. Defaults are:
+* Windows: `%appdata%/SHIELD`
+* Mac: `~/Library/Application Support/SHIELD`
+* Linux: `~/.SHIELD`
 
 ### Config-file
-This is always SHIELD.conf in your _**Data-folder**_ if it doesn't exist you are free to make one
-(just make sure it's not SHIELD.conf.txt)
+This is always `SHIELD.conf` in your _**Data-folder**_ if it doesn't exist you are free to make one
+(just make sure it's not `SHIELD.conf.txt`)
 
 ## Syncing
 
