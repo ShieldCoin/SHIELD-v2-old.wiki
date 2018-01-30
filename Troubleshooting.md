@@ -40,3 +40,17 @@ Now you should see the wallet balance correctly (You can remove `rescan=1` from 
 ## The 'Self-efficacy' way
 If you want to find something out by yourself your best bet is checking the **_Data-folder_** for debug.log
 and seeing what the most recent events were, if you have worked with other coins before this might resolve the situation faster
+
+## TOR network
+
+### Mac
+follow instructions for manual terminal commands, install TOR via Homebrew read TOR website: https://www.torproject.org/docs/tor-doc-osx.html.en
+
+Start TOR, type: `brew services start tor` > Switch off Stealth mode in Firewall settings during installation
+
+Create a text file and save under shield.config in SHIELD app folder. Open in _**Data-folder**_
+Copy in TOR nodes into _**Config-file**_ file read: https://github.com/ShieldCoin/SHIELD/wiki/Using-Tor-qt-nodes
+
+the last step makes sure your settings in QT Wallet are correct under network tab > IP field type: LOCALHOST will give local IP address, Port 9050, SOCKSVersion: 5.
+
+Not only your #SHIELDWallet is 100% anonymous, your Mac is now 100% TOR stealth!
