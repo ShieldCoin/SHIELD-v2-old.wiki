@@ -14,9 +14,9 @@ Using the default sgminer, you might not be able to mine all the SHIELD algos.
 Available algos are: `scrypt, lyra2rev2, myriadcoin-groestl` (untested). Downloadable from: https://github.com/nicehash/sgminer/releases
 
 ### CPU (not recommended)
-Using the following program you can mine the `scrypt` algo, though it'll be competing with ASICs that can hash many _thousands_ of times faster than a CPU so **CPU mining is strongly discouraged**.
+Using the following program you can mine all algos, though it'll be competing with ASICS and/or GPU's that can hash many _hunderds_ or _thousands_ of times faster than a CPU so **CPU mining is strongly discouraged**.
 
-No other algos are supported with this version: https://github.com/LucasJones/cpuminer-multi/releases
+You can use this miner to mine on all algos: https://github.com/JayDDee/cpuminer-opt
 
 ## b) Setting up your .bat file for pool mining
 
