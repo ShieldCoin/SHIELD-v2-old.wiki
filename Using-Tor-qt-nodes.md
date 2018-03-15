@@ -1,21 +1,14 @@
 # Using Tor nodes with the QT wallet
-1. Add the following to your `SHIELD.conf` in `%appdata%/SHIELD/` (Windows)l, `~/.SHIELD/` (Linux) or `~/Library/Application Support/SHIELD` for mac:
+1. Add the following to your `SHIELD.conf` in: `%appdata%/SHIELD/` (Windows), `~/.SHIELD/` (Linux) or `~/Library/Application Support/SHIELD` (Mac):
 
    ```
    onlynet=tor
    connect=2bbcmwbxoicst2h2.onion
    connect=egwk5cpy557dphqm.onion
    connect=catogooot5rsf3li.onion
-   connect=ehkl7b74bygj7asc.onion
-   connect=sclmhhu5oz3uqhwn.onion
-   connect=ltp6mab2k2zms2so.onion
-   connect=ouktd5f4ddhqih3e.onion
-   connect=fb5afzj74jobwn5b.onion
-   connect=kbb2bzqok3sefno2.onion
-   connect=k3an3vwyanfqn6md.onion
-   connect=y4gj4xiispj2sic3.onion
-   connect=vrf6vnlefe2zpgmq.onion
-   connect=vd2jhz4clcreg7xv.onion
+   connect=6vg6bcexl5tynjqp.onion
+   connect=tqbrn4rnwsjol6xw.onion
+   connect=avxjazbutru5mufe.onion
    connect=w3z6kpzdtxbphrwy.onion
    connect=cx4ym6mbf6rw7nbd.onion
    connect=oj4k7gr3e6a4zgvc.onion
