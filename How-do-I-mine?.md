@@ -82,9 +82,9 @@ e.g. https://xsh.umine.org has `x17` on the table on the right-hand side, with p
 
 The `<WALLET_ADDRESS>` you want to collect your mining rewards in needs to be generated, and looks like `STKcaQS8MVBs1C457k89pCvverLvH58a1w`
 
-The recommended wallet to use to generate one is the QT wallet, though you can use the Electrum wallet, a paper wallet (https://paper.shieldcurrency.com), an exchange address (e.g. from https://stocks.exchange) or the Android wallet.
+The recommended wallet to use to generate one is the QT wallet, though you can use the web wallet (https://wallet.shieldx.sh), the Electrum wallet, a paper wallet (https://paper.shieldcurrency.com), an exchange address (e.g. from https://coinexchange.io) or the Android wallet.
 
-_**IMPORTANT:** Some pools that support all the XSH algos (such as https://xsh.umine.org and https://bilbotel.fr) require a **different wallet address for every algo**. If you use the same wallet address on two different algos on the same pool, you will get a `Stratum authentication failed` error! As such, it's recommended you make a different `.bat` file for every algo (with different wallet addresses) to avoid this._
+_**IMPORTANT:** Some pools that support multiple XSH algos (such as https://antminepool.com and https://bilbotel.fr) require a **different wallet address for every algo**. If you use the same wallet address on two different algos on the same pool, you will get a `Stratum authentication failed` error! As such, it's recommended you make a different `.bat` file for every algo (with different wallet addresses) to avoid this._
 
 ***
 Happy mining! Example `.bat` configurations are in section b) above.
