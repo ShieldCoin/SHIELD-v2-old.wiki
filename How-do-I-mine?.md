@@ -16,7 +16,7 @@ Available algos are: `scrypt, lyra2rev2, myriadcoin-groestl` (untested). Downloa
 If you want to mine the `lyra2v2` algo specifically, mkxminer is a great asm-optimised lyra2v2 miner you can use: https://bitcointalk.org/index.php?topic=2360168
 
 ### CPU (not recommended)
-Using the following program you can mine all algos, though it'll be competing with ASICS and/or GPU's that can hash many _hunderds_ or _thousands_ of times faster than a CPU so **CPU mining is strongly discouraged**.
+Using the following program you can mine all algos, though it'll be competing with ASICs and/or GPUs that can hash many _hundreds_ or _thousands_ of times faster than a CPU, so **CPU mining is strongly discouraged**.
 
 You can use this miner to mine on all algos: https://github.com/JayDDee/cpuminer-opt
 
