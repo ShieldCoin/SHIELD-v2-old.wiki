@@ -13,6 +13,8 @@ Using the default sgminer, you might not be able to mine all the SHIELD algos.
 
 Available algos are: `scrypt, lyra2rev2, myriadcoin-groestl` (untested). Downloadable from: https://github.com/nicehash/sgminer/releases
 
+If you want to mine the `lyra2v2` algo specifically, mkxminer is a great asm-optimised lyra2v2 miner you can use: https://bitcointalk.org/index.php?topic=2360168
+
 ### CPU (not recommended)
 Using the following program you can mine all algos, though it'll be competing with ASICS and/or GPU's that can hash many _hunderds_ or _thousands_ of times faster than a CPU so **CPU mining is strongly discouraged**.
 
