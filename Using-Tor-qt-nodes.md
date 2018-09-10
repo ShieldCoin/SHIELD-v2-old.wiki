@@ -19,7 +19,7 @@
    connect=m5wkhjmsu6tno7vg.onion
    connect=vlbkobjzqdz4jtav.onion
    connect=va7aht25p4davcp7.onion
-   tor=127.0.0.1:9050
+   onion=127.0.0.1:9050
    ```
    _**Note:** Tor may use port 9150 instead (e.g. for the browser bundle). If the above doesn't work, change the port to 9150 and try again._
 
