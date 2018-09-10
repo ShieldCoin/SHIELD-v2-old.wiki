@@ -1,19 +1,23 @@
 # Mining XSH
-_**Note:** the five PoW algos available to mine for SHIELD are `scrypt, x17, lyra2v2, myriad-groestl` and `blake2s`_
+_**Note:** the six PoW algos available to mine for SHIELD are `scrypt, x17, lyra2v2, myriad-groestl`, `blake2s` and `x16s`_
 ## a) Choose your hardware
 ### NVIDIA GPU
 NVIDIA GPUs support all the SHIELD algos. 
 
-For all algos except `scrypt`, Alexis78's ccminer fork is highly recommended: http://ccminer.org/preview/ccminer-hsr-alexis-x86-cuda8.7z `(Windows)`
+`lyra2v2`, `blake2s`, `myriad-groestl`: Alexis78's ccminer fork is highly recommended: http://ccminer.org/preview/ccminer-hsr-alexis-x86-cuda8.7z `(Windows)`
 
-For `scrypt`, Tpruvot's fork is recommended, though it'll be competing with ASICs that can hash hundreds of times faster so mining `scrypt` is not ideal: https://github.com/tpruvot/ccminer/releases `(Windows)` (choose the latest x86 build)
+`x16s`, `x17`: Z-Enemy's closed-source miner is recommended: https://bitcointalk.org/index.php?topic=3378390.0
+
+(However, for an open-source alternative, the above Alexis78 fork is recommended for `x17`, and the below Tpruvot fork is recommended for `x16s`)
+
+`scrypt`: Tpruvot's fork is recommended, though it'll be competing with ASICs that can hash hundreds of times faster so mining `scrypt` is not ideal: https://github.com/tpruvot/ccminer/releases `(Windows)` (choose the latest x86 build)
 
 ### AMD GPU
 Using the default sgminer, you might not be able to mine all the SHIELD algos.
 
 Available algos are: `scrypt, lyra2rev2, myriadcoin-groestl` (untested). Downloadable from: https://github.com/nicehash/sgminer/releases
 
-If you want to mine the `lyra2v2` algo specifically, mkxminer is a great asm-optimised lyra2v2 miner you can use: https://bitcointalk.org/index.php?topic=2360168
+If you want to mine the `lyra2v2` algo specifically, lyclMiner is a great asm-optimised lyra2v2 miner you can use: https://github.com/CryptoGraphics/lyclMiner/releases
 
 ### CPU (not recommended)
 Using the following program you can mine all algos, though it'll be competing with ASICs and/or GPUs that can hash many _hundreds_ or _thousands_ of times faster than a CPU, so **CPU mining is strongly discouraged**.
@@ -47,30 +51,26 @@ You will need to replace `<ALGO>`, `<POOL>`, `<PORT>` and `<WALLET_ADDRESS>` bef
 
 You may choose which `<ALGO>` to use, though you may be restricted to some (e.g. `cpuminer-multi` can only mine the `scrypt` algorithm).
 
-With SHIELD, you can choose from the algos: `scrypt, x17, lyra2v2, myriad-groestl, blake2s`. These may have different name variations depending on the miner that you use (try using the `--help` flag with your miner, or entering the `/kernel` folder to find these names).
+With SHIELD, you can choose from the algos: `scrypt, x17, lyra2v2, myriad-groestl, blake2s, x16s`. These may have different name variations depending on the miner that you use (try using the `--help` flag with your miner, or entering the `/kernel` folder to find these names).
 
 e.g. ccminer uses `lyra2v2` and `myr-gr`, whereas sgminer uses `lyra2REv2` and `myriadcoin-groestl` instead.
 
 ### ii) POOL
-You can use the following pools, though most only support a subset of the five algos. Please visit the pool homepage to see if your chosen algorithm is supported on that pool.
+Here are some pools that support SHIELD, though some only support a subset of the six algos. Please visit the pool homepage to see if your chosen algorithm is supported on that pool.
 
-https://xsh.umine.org (all algos available) - use `xsh.umine.org` for `<POOL>`
+https://xsh.umine.org (all algos except `x16s`) - use `xsh.umine.org` for `<POOL>`
 
-https://bigmine.org (all algos available) - use `bigmine.org` for `<POOL>`
+https://bsod.pw (all algos available) - use `eu.bsod.pw`, `us.bsod.pw` or `asia.bsod.pw` for `<POOL>`
 
-https://bilbotel.fr (all algos available) - use `pool.bilbotel.fr` for `<POOL>`
+https://powermining.pw (all algos available) - use `pool.powermining.pw` for `<POOL>`
 
 https://antminepool.com (all algos available) - use `s.antminepool.com` for `<POOL>`
 
-https://mining-dutch.nl (scrypt) - registration required
+https://miningpatriot.com/ (`x16s`) - use `mine.miningpatriot.com` for `<POOL>`
 
-http://bsod.pw (blake2s, x17) - use `pool.bsod.pw` for `<POOL>`
+https://bilbotel.fr ((all algos except `x16s`) - use `pool.bilbotel.fr` for `<POOL>`
 
-https://umine.org (myr-gr) - use `s.umine.org` for `<POOL>`
-
-https://crypto.n-engine.com (on hold)
-
-https://beardedpool.fr (on hold)
+https://umine.org (`myr-gr`) - use `s.umine.org` for `<POOL>`
 
 ### iii) PORT
 
